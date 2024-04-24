@@ -1,1 +1,0 @@
-SpeedDate - Common functionality for Server and Client, like IoC-kernel and configuration-manager.
