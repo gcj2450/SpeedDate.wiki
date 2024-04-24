@@ -20,11 +20,11 @@ SpeedDate - Common functionality for Server and Client, like IoC-kernel and conf
 
 **SpeedDate.Client.ClientPlugins** - Common types for client-plugins
 
-**SpeedDate.Client.ClientPlugins.Peer **- All client-plugins for a peer. Your game-client should make use of these
+**SpeedDate.Client.ClientPlugins.Peer**- All client-plugins for a peer. Your game-client should make use of these
 
-**SpeedDate.Client.ClientPlugins.GameServer **- All plugins for the game-server, e.g. to register itself to the master
+**SpeedDate.Client.ClientPlugins.GameServer**- All plugins for the game-server, e.g. to register itself to the master
 
-**SpeedDate.Client.ClientPlugins.Spawner **- All plugins for the spawner
+**SpeedDate.Client.ClientPlugins.Spawner**- All plugins for the spawner
 
 **SpeedDate.Client.Spawner.Console** - The actual Spawner-Console-Application
 
