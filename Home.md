@@ -16,7 +16,7 @@ SpeedDate - Common functionality for Server and Client, like IoC-kernel and conf
 
 ****Client****
 
-**SpeedDate.Client **- Connects to the server and dispatches messages to the client-plugins
+**SpeedDate.Client**- Connects to the server and dispatches messages to the client-plugins
 
 **SpeedDate.Client.ClientPlugins** - Common types for client-plugins
 
